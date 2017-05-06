@@ -23,7 +23,7 @@ The application was developed using Visual Studio 2015 Community Edition. [Downl
 
 **Owner of the repository**
 
-***** Northwest Missouri State University
+ **Northwest Missouri State University**
 
 # Maintained By #
 
